@@ -1,25 +1,26 @@
 ---
-title: Requisitos de sistema do curso de instrutor ao vivo
+title: Requisitos do sistema para cursos em tempo real
 description: Saiba mais sobre os requisitos de Adobe Connect, hardware e software para os cursos de instrutor ao vivo. Verifique seu sistema antes do início da aula.
+hold: true
 autotag-review: '2026-10-12T16:22:56.996Z'
 TQID: 'https://experienceleague.adobe.com/voxnxb196Od3hppzO-R9oY-iciTyHc-x6myezUvsAME'
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 
-# Requisitos de sistema do curso de instrutor ao vivo
+# Requisitos do sistema para cursos em tempo real
 
 ## Prepare-se com o Adobe Connect
 
 As sessões em tempo real serão conduzidas usando o Adobe Connect. Siga estes pontos de verificação para ajudar a evitar problemas técnicos durante a sessão em tempo real:
 
 1. Execute este [teste de diagnóstico](https://training.adobeconnect.com/common/help/en/support/meeting_test.htm) para garantir que o Adobe Connect esteja funcionando corretamente no seu sistema.
-1. Consulte as [especificações técnicas](https://helpx.adobe.com/br/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) do Adobe Connect.
+1. Consulte as [especificações técnicas](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) do Adobe Connect.
 1. Você pode associar-se ao Adobe Connect por meio de um navegador ou do aplicativo de desktop. Se o aplicativo de desktop já estiver instalado e você estiver com problemas, desinstale o aplicativo Adobe Connect e reinstale-o usando a versão mais recente fornecida [aqui](https://helpx.adobe.com/in/adobe-connect/connect-downloads-updates.html).
 
 Você encontrará o link personalizado da sala de reunião virtual no convite do calendário. No dia do treinamento, recomendamos iniciar o link de 5 a 10 minutos antes do início da aula.
@@ -47,3 +48,5 @@ Recursos adicionais:
 >[!NOTE]
 >
 >Não efetuar login. Basta testar se você pode acessar o link em seu navegador sem que a rede da sua empresa o bloqueie. Você poderá ver a mensagem &quot;o Adobe ID não está vinculado às contas da solução Adobe Experience Cloud&quot;, que é esperada. Os links não têm como objetivo que os alunos acessem nada antecipadamente até que você chegue à aula. No primeiro dia de aula, o instrutor fornecerá as credenciais para fazer logon.
+
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case).
