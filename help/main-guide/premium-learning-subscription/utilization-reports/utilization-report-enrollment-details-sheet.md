@@ -1,15 +1,16 @@
 ---
 title: Como Entender a Folha de Detalhes da Inscrição
 description: Saiba como interpretar os campos na planilha Detalhes da Inscrição do Relatório de Utilização do Aprendizado.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '404'
 ht-degree: 0%
 ---
 
@@ -46,4 +47,4 @@ Uma referência rápida para ler a guia &quot;Detalhes da Inscrição&quot; do R
 - Cada linha = uma inscrição no curso, não um aluno. Um aluno com 3 cursos é exibido 3 vezes.
 - As linhas autoprojetadas sempre mostrarão espaços em branco para Status de entrega da classe, Presença, Início/Fuso horário da classe e Fuso horário — essas colunas se aplicam somente a sessões ativas.
 
-**Pergunta não listada aqui? [Contate-nos](https://adobe.service-now.com/adls?category=9).**
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).

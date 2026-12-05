@@ -1,11 +1,12 @@
 ---
 user-guide-title: Centro de ajuda do Premium Learning
 user-guide-description: Encontre respostas sobre a Premium Learning, incluindo benefícios de assinatura e renovação, coorte e preparação ao vivo do curso do instrutor, requisitos do sistema, reagendamento e cancelamentos, além de suporte técnico.
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [Preparar-se para um curso de instrutor ao vivo](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [Participe de uma sessão ao vivo do curso de instrutor](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - Requisitos do sistema {#lic-system-requirements}
-    - [Requisitos de sistema do curso de instrutor ao vivo](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [Requisitos do sistema para cursos em tempo real](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [Requisitos adicionais do sistema por solução](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)

@@ -1,15 +1,16 @@
 ---
 title: Políticas de Reprogramação e Cancelamento
 description: Saiba como cancelar ou reagendar um coorte ou uma inscrição no curso. Revise as políticas aplicáveis antes de cancelar a inscrição.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '152'
+source-wordcount: '153'
 ht-degree: 0%
 ---
 
@@ -33,4 +34,4 @@ Para reprogramar para uma data diferente:
 
 Visite os [Termos e Condições](/help/main-guide/terms-and-conditions.md) para obter informações completas sobre reagendamento, cancelamento e políticas de não comparência.
 
-**Pergunta não listada aqui?** [Fale conosco](https://adobe.service-now.com/adls?category=5).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).

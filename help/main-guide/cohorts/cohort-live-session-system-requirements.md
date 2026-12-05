@@ -1,15 +1,16 @@
 ---
 title: Requisitos do sistema para sessões ativas de coorte
 description: Prepare-se para as sessões de coorte ao vivo com a orientação de configuração da Adobe Connect, requisitos de hardware e software e recursos de suporte técnico.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '369'
 ht-degree: 0%
 ---
 
@@ -52,5 +53,4 @@ Você encontrará o link personalizado da sala de reunião virtual no convite do
 >
 >Não efetuar login. Basta testar se você pode acessar o link em seu navegador sem que a rede da sua empresa o bloqueie. Você poderá ver a mensagem &quot;o Adobe ID não está vinculado às contas da solução Adobe Experience Cloud&quot;, que é esperada. O link não tem como objetivo que os alunos acessem nada antes da aula. No primeiro dia de aula, o instrutor fornecerá as credenciais para fazer logon.
 
-
-
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).

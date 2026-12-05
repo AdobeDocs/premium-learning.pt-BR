@@ -1,15 +1,16 @@
 ---
 title: Encontrar um problema técnico ao acessar o treinamento
 description: Saiba mais sobre as etapas e os recursos de suporte para problemas de acesso de treinamento, problemas de desempenho do Adobe Connect, acesso à sala de reunião, reprodução de conteúdo sob demanda e ambientes de sandbox.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '771'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 Precisa de ajuda para iniciar uma sala de reunião ou conteúdo? Está tendo problemas com sua experiência em sala de aula agora?
@@ -65,14 +66,14 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
 
 ## Estou com problemas para reproduzir um vídeo sob demanda (ele não carrega, o player está paralisado, um módulo está ausente, etc.). O que eu faço?
 
-Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://adobe.service-now.com/adls?category=6) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
+Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
 
 ## Estou tendo problemas com meu ambiente de sandbox.
 
-Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://adobe.service-now.com/adls?category=26).
+Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
 
 ## Dicas de entregabilidade por email
 
 Emails de aprendizado e convites do calendário são enviados de [plsnore@adobe.com](mailto:plsnore@adobe.com) (endereço sem resposta). Para garantir que você receba atualizações importantes, adicione este endereço de email aos seus contatos ou à lista de remetentes confiáveis. Se você acha que perdeu um email, verifique sua pasta de spam ou lixo eletrônico, bem como todas as guias da caixa de entrada filtradas (como a guia **[!UICONTROL Outros]** no Outlook).
 
-Pergunta não listada aqui? [Fale conosco](https://adobe.service-now.com/adls?category=6).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
