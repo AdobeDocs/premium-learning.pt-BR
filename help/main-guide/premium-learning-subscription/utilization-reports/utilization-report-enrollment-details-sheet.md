@@ -46,4 +46,4 @@ Uma referência rápida para ler a guia &quot;Detalhes da Inscrição&quot; do R
 - Cada linha = uma inscrição no curso, não um aluno. Um aluno com 3 cursos é exibido 3 vezes.
 - As linhas autoprojetadas sempre mostrarão espaços em branco para Status de entrega da classe, Presença, Início/Fuso horário da classe e Fuso horário — essas colunas se aplicam somente a sessões ativas.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).

@@ -23,7 +23,7 @@ Ingresse na sala de reunião usando o link personalizado nos convites do calend�
 
 Se você não tiver um convite do calendário ou não puder ingressar no link personalizado, siga estas etapas de backup para iniciar a sala de reunião:
 
-1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/pt-br/premium/learnings).
 1. Navegue até a seção **[!UICONTROL Aprendizado em andamento]**.
 1. Em **[!UICONTROL Professor em tempo real]**, localize seu curso.
 1. Na visão geral, alterne para a guia **[!UICONTROL Detalhes da sessão]** e localize o dia em que você estiver.
@@ -33,4 +33,4 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
    >
    >A sala de reunião fica disponível 15 minutos antes da hora de início.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
