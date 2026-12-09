@@ -1,7 +1,6 @@
 ---
 title: Visão Geral do Relatório de Utilização
 description: Saiba mais sobre os relatórios de utilização de assinatura do Premium Learning, incluindo acesso a relatórios, dados históricos disponíveis e alterações de relatórios anteriores.
-hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:
@@ -10,7 +9,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '246'
 ht-degree: 0%
@@ -39,4 +38,4 @@ O novo relatório de utilização é gerado a partir de nossa plataforma de apre
 
 O relatório atualizado também inclui insights adicionais que não estavam disponíveis anteriormente, como informações mais detalhadas sobre a conclusão e a visibilidade das não mostradas do aluno, fornecendo uma visualização mais abrangente da atividade de aprendizado da sua organização.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case).

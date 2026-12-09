@@ -1,14 +1,13 @@
 ---
 title: Encontrar um problema técnico ao acessar o treinamento
 description: Saiba mais sobre as etapas e os recursos de suporte para problemas de acesso de treinamento, problemas de desempenho do Adobe Connect, acesso à sala de reunião, reprodução de conteúdo sob demanda e ambientes de sandbox.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 0%
@@ -32,8 +31,8 @@ Precisa de ajuda para iniciar uma sala de reunião ou conteúdo? Está tendo pro
 - Experimente um navegador alternativo.
 - Tente uma rede ou um dispositivo alternativo. As configurações de rede ou firewall da sua organização podem estar impedindo o acesso à sala de reunião virtual. Se disponível, tente usar uma rede diferente ou um dispositivo pessoal.
 - Ativar as configurações do dispositivo de áudio.
-- Consulte as [especificações técnicas](https://helpx.adobe.com/br/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) do Adobe Connect.
-- Inclua na lista de permissões os domínios, endereços IP e portas de rede necessários, conforme recomendado pelo departamento de engenharia. Recomendamos compartilhar este [artigo relevante do Adobe](https://helpx.adobe.com/br/adobe-connect/firewall-proxy-server-configuration-adobe-connect.html) com a equipe de TI de sua organização para que ela possa permitir as portas UDP e TCP necessárias e garantir a conectividade de mídia adequada.
+- Consulte as [especificações técnicas](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) do Adobe Connect.
+- Inclua na lista de permissões os domínios, endereços IP e portas de rede necessários, conforme recomendado pelo departamento de engenharia. Recomendamos compartilhar este [artigo relevante do Adobe](https://helpx.adobe.com/adobe-connect/firewall-proxy-server-configuration-adobe-connect.html) com a equipe de TI de sua organização para que ela possa permitir as portas UDP e TCP necessárias e garantir a conectividade de mídia adequada.
 
 **Recursos adicionais do Adobe Connect:**
 
@@ -47,7 +46,7 @@ Precisa de ajuda para iniciar uma sala de reunião ou conteúdo? Está tendo pro
 Ingresse na sala de reunião usando o link personalizado nos convites do calendário.
 
 Se você não tiver um convite do calendário ou não puder ingressar no link personalizado, siga estas etapas de backup para iniciar a sala de reunião:
-1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/pt-br/premium/learnings).
+1. Ir para [**[!UICONTROL Meu Aprendizado ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Navegue até a seção **[!UICONTROL Aprendizado em andamento]**.
 1. Em **[!UICONTROL Professor em tempo real]**, localize seu curso.
 1. Você deve ver uma visão geral. Alterne para a guia **[!UICONTROL Detalhes da sessão]** e localize o dia em que você estiver.
@@ -58,7 +57,7 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
 Ingresse na sala de reunião usando o link personalizado nos convites do calendário.
 
 Se você não tiver um convite do calendário ou não puder ingressar no link personalizado, siga estas etapas de backup para iniciar a sala de reunião:
-1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/pt-br/premium/learnings).
+1. Ir para [**[!UICONTROL Meu Aprendizado ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Navegue até a seção **[!UICONTROL Aprendizado em andamento]**.
 1. Localize a coorte.
 1. Navegue até a semana apropriada e expanda a sessão.
@@ -66,14 +65,14 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
 
 ## Estou com problemas para reproduzir um vídeo sob demanda (ele não carrega, o player está paralisado, um módulo está ausente, etc.). O que eu faço?
 
-Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
+Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
 
 ## Estou tendo problemas com meu ambiente de sandbox.
 
-Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://experienceleague.adobe.com/support/v2/en/open-case).
 
 ## Dicas de entregabilidade por email
 
 Emails de aprendizado e convites do calendário são enviados de [plsnore@adobe.com](mailto:plsnore@adobe.com) (endereço sem resposta). Para garantir que você receba atualizações importantes, adicione este endereço de email aos seus contatos ou à lista de remetentes confiáveis. Se você acha que perdeu um email, verifique sua pasta de spam ou lixo eletrônico, bem como todas as guias da caixa de entrada filtradas (como a guia **[!UICONTROL Outros]** no Outlook).
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case).
