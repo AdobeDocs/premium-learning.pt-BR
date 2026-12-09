@@ -1,13 +1,12 @@
 ---
 title: Requisitos do sistema para cursos em tempo real
 description: Saiba mais sobre os requisitos de Adobe Connect, hardware e software para os cursos de instrutor ao vivo. Verifique seu sistema antes do início da aula.
-hold: true
 autotag-review: '2026-10-12T16:22:56.996Z'
 TQID: 'https://experienceleague.adobe.com/voxnxb196Od3hppzO-R9oY-iciTyHc-x6myezUvsAME'
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '371'
 ht-degree: 0%

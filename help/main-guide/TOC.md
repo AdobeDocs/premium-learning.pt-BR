@@ -1,12 +1,11 @@
 ---
 user-guide-title: Centro de ajuda do Premium Learning
 user-guide-description: Encontre respostas sobre a Premium Learning, incluindo benefícios de assinatura e renovação, coorte e preparação ao vivo do curso do instrutor, requisitos do sistema, reagendamento e cancelamentos, além de suporte técnico.
-hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
