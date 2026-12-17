@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '433'
 ht-degree: 0%
 ---
 
@@ -17,22 +17,30 @@ ht-degree: 0%
 
 ## Como a presença é rastreada para o coorte?
 
-A participação é rastreada somente com base na participação nas sessões ativas. Se você não puder participar de uma sessão em tempo real, assistir à gravação posteriormente não contará para sua gravação de participação.
+Antes de janeiro de 2027, a participação era rastreada com base na participação em sessões ao vivo e pelo menos 75% da conclusão de cada tipo de atividade em cada semana. A presença ao vivo é contabilizada nos requisitos de conclusão de coorte, enquanto as gravações de sessão não o são.
 
-## Por que a participação ao vivo é necessária?
+**A partir de janeiro de 2027, a conclusão da coorte será determinada pela conclusão bem-sucedida do Desafio Capstone.** Embora a participação ao vivo não conte mais para a conclusão da coorte, espera-se que os alunos ainda participem de todas as atividades de aprendizado semanais, incluindo sessões ao vivo.
 
-As sessões ao vivo oferecem oportunidades que as gravações não podem replicar totalmente. Ao participar ao vivo, você poderá fazer perguntas, participar de discussões e praticar ao lado de seus colegas em um ambiente interativo. Recomendamos que todos priorizem participar de cada sessão sempre que possível.
+## Por que a participação ao vivo é importante?
+
+As sessões ao vivo são parte integrante da experiência de aprendizado de coorte, oferecendo oportunidades para se envolver com seu instrutor, fazer perguntas, participar de discussões e praticar junto a seus colegas, incluindo tempo dedicado para colaborar no Desafio Capstone com seu grupo.
+
+Embora haja gravações disponíveis para ajudá-lo a acompanhar as sessões perdidas, recomendamos que você priorize a participação ao vivo para se manter envolvido, aproveitar seu aprendizado a cada semana e se preparar para o sucesso em toda a coorte.
 
 ## Como posso permanecer no caminho certo durante a coorte?
 
-Testes curtos fazem parte dos módulos de autoestudo de cada semana. Isso o ajuda a verificar sua compreensão dos tópicos e conceitos que foram abordados.
+Para manter o controle, priorize participar de sessões ao vivo, concluir módulos e testes semanais personalizados e contribuir ativamente para o Desafio Capstone do seu grupo em toda a coorte.
 
-Próximo ao fim da coorte, você concluirá um questionário de avaliação final com cerca de 40 perguntas para encerrar seu aprendizado.
+Testes curtos são incluídos nos módulos individualizados de cada semana para ajudar você a verificar sua compreensão, reforçar os conceitos principais e identificar áreas em que pode ser necessário praticar mais. Próximo ao fim da coorte, você concluirá uma avaliação final de aproximadamente 40 perguntas para avaliar sua compreensão geral.
 
-Você também pode acompanhar seu progresso através da conclusão do projeto Desafio Capstone. Essa atividade em grupo oferece a oportunidade de aplicar o que você aprendeu a um cenário do mundo real.
+Em toda a coorte, você também trabalhará com seu grupo no Desafio Capstone, aplicando o que você aprendeu a um cenário real. Manter-se engajado com as atividades de aprendizado semanal e fazer um progresso consistente com seu grupo ajudará a prepará-lo para a conclusão bem-sucedida do Desafio Capstone e da coorte.
+
+Também incentivamos você a usar o quadro de discussão para fazer perguntas, buscar orientação e permanecer conectado com seu instrutor, facilitador e colegas alunos.
 
 ## O que acontece no final da coorte?
 
-As últimas semanas incluem um Desafio Capstone para aplicar seu aprendizado e algum tempo de preparação da certificação para prepará-lo para o exame de certificação Adobe.
+Durante as últimas semanas da coorte, você e seu grupo farão uma breve apresentação sobre o projeto Capstone Challenge, apresentando seu trabalho e recebendo feedback de instrutores e colegas da Adobe.
 
-Os emblemas de conclusão de coorte estarão disponíveis em [Minhas conquistas](https://experienceleague.adobe.com/pt-br/premium/my-achievements).
+Para coortes alinhados a uma certificação Adobe, dicas e orientações também podem ser fornecidas para ajudá-lo a se preparar para o exame de certificação relevante.
+
+Os emblemas de conclusão de coorte estarão disponíveis em [Minhas conquistas](https://experienceleague.adobe.com/en/premium/my-achievements).

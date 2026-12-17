@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Ingresse na sala de reunião **usando o link personalizado nos convites do calen
 
 Se você não tiver um convite do calendário, siga estas etapas de backup para iniciar a sala de reunião:
 
-1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/pt-br/premium/learnings).
+1. Ir para [**[!UICONTROL Meu Aprendizado ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Navegue até a seção **[!UICONTROL Aprendizado em andamento]**.
 1. Localize a coorte.
 1. Navegue até a semana apropriada e expanda a sessão.
@@ -33,7 +33,7 @@ Se você não tiver um convite do calendário, siga estas etapas de backup para 
 
 Se você não conseguir ingressar por meio do link personalizado no convite do calendário, siga estas etapas de backup para iniciar a sala de reunião:
 
-1. Ir para [**[!UICONTROL Meu Aprendizado &#x200B;]**](https://experienceleague.adobe.com/pt-br/premium/learnings).
+1. Ir para [**[!UICONTROL Meu Aprendizado ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Navegue até a seção **[!UICONTROL Aprendizado em andamento]**.
 1. Localize a coorte.
 1. Navegue até a semana apropriada e expanda a sessão.
@@ -41,9 +41,9 @@ Se você não conseguir ingressar por meio do link personalizado no convite do c
 
 ## Estou tendo problemas com meu ambiente.
 
-Você receberá acesso ao ambiente de sandbox no primeiro dia da coorte.
+Você terá acesso ao ambiente de sandbox 24 horas antes do início da coorte.
 
-Se você tiver problemas com o ambiente ao executar suas atividades de coorte, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR) e forneça uma descrição detalhada do que está encontrando.
+Se você tiver problemas com o ambiente ao executar suas atividades de coorte, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case) e forneça uma descrição detalhada do que está encontrando.
 
 ## Estou tendo problemas com o Adobe Connect.
 
