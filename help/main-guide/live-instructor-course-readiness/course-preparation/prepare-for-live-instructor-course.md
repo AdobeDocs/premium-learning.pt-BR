@@ -9,9 +9,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '547'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,16 @@ Dica de entrega de email:
 ## A Premium Learning fornece instâncias de demonstração ou treinamento? Como faço para acessar meu ambiente para a aula?
 
 Para clientes que participam de um curso de instrutor ao vivo (virtual ou presencial), você receberá um ambiente de sandbox pela duração do curso. Seu instrutor fornecerá os detalhes e o acesso da instância no primeiro dia de aula.
+
+## Quais são os requisitos de conclusão dos cursos de instrutor ao vivo?
+
+Para concluir com êxito um curso ministrado por instrutor ao vivo, você deve participar de pelo menos 75% do tempo de instrução programado. Para cursos de vários dias, esse requisito se aplica a cada dia individual, não à duração total do curso.
+
+## Minha participação ainda contará se eu sair e voltar a participar de um curso de instrutor ao vivo?
+
+Sim. Se você precisar se afastar e reingressar em uma sessão ao vivo, seu tempo de participação será rastreado cumulativamente. Desde que você participe de pelo menos 75% do tempo de instrução programado (cada dia para cursos de vários dias), você atenderá aos requisitos de conclusão.
+
+No entanto, recomendamos que você reserve um tempo dedicado para participar do curso em sua totalidade. Sair e reingressar frequentemente em uma sessão pode interromper a experiência de aprendizado para você e seus colegas alunos, e você pode perder instruções, discussões ou atividades práticas importantes.
 
 ## Recomendações para um treinamento bem-sucedido
 

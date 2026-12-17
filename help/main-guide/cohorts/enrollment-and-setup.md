@@ -7,7 +7,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
 source-wordcount: '361'
 ht-degree: 0%
@@ -33,15 +33,15 @@ Se você não tiver um email, verifique sua pasta de spam ou lixo eletrônico e 
 
 ## Como faço para obter acesso a um ambiente para usar durante a coorte?
 
-Você receberá acesso a um ambiente de sandbox no primeiro dia da sua coorte.
+Você receberá acesso a um ambiente de sandbox 24 horas antes do início de sua coorte. Você o encontrará no **[!UICONTROL Meu Hub]** e no **[!UICONTROL Meu Aprendizado]**.
 
 ## O que é um quadro de discussão e como posso obter acesso?
 
-Cada coorte vem com um **[!UICONTROL quadro de discussão]** — o espaço principal para você e sua coorte publicarem, compartilharem e apoiarem uns aos outros, com a orientação de seu instrutor e facilitador em todo o programa.
+Cada coorte inclui um **[!UICONTROL quadro de discussão]** — um espaço dedicado para se conectar com outros alunos, fazer perguntas, compartilhar reflexões, trocar recursos e colaborar durante todo o programa. Seu instrutor e facilitador também participarão de discussões, fornecerão orientação e compartilharão atualizações e anúncios importantes.
 
-O quadro de discussão é para você e seus colegas de coorte se conectarem, colaborarem e crescerem juntos. Compartilhe suas reflexões, faça perguntas, troque recursos e apóie-se em todo o programa. Seu instrutor e facilitador também estarão conferindo — participando de conversas, oferecendo orientação e ajudando a aprofundar seu aprendizado. Aproveite ao máximo esse espaço ao se envolver ativamente e aprender uns com os outros!
+Você pode pesquisar discussões para encontrar conversas e recursos relevantes, receber notificações para respostas e receber notificações por email para anúncios importantes de toda a coorte.
 
-Você receberá acesso ao seu quadro de discussão **no primeiro dia da sua coorte.**
+**Você terá acesso ao seu quadro de discussão no primeiro dia da sua coorte.** Recomendamos que você participe ativamente e consulte o fórum de discussão regularmente para se manter conectado, informado e envolvido durante toda a sua experiência de aprendizado.
 
 ## Como faço para participar das minhas sessões ativas de coorte?
 

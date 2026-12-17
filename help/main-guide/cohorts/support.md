@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -41,9 +41,9 @@ Se você não conseguir ingressar por meio do link personalizado no convite do c
 
 ## Estou tendo problemas com meu ambiente.
 
-Você receberá acesso ao ambiente de sandbox no primeiro dia da coorte.
+Você terá acesso ao ambiente de sandbox 24 horas antes do início da coorte.
 
-Se você tiver problemas com o ambiente ao executar suas atividades de coorte, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR) e forneça uma descrição detalhada do que está encontrando.
+Se você tiver problemas com o ambiente ao executar suas atividades de coorte, [contate-nos](https://experienceleague.adobe.com/support/v2/pt-br/open-case) e forneça uma descrição detalhada do que está encontrando.
 
 ## Estou tendo problemas com o Adobe Connect.
 
