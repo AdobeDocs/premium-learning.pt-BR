@@ -43,4 +43,4 @@ Durante as últimas semanas da coorte, você e seu grupo farão uma breve aprese
 
 Para coortes alinhados a uma certificação Adobe, dicas e orientações também podem ser fornecidas para ajudá-lo a se preparar para o exame de certificação relevante.
 
-Os emblemas de conclusão de coorte estarão disponíveis em [Minhas conquistas](https://experienceleague.adobe.com/en/premium/my-achievements).
+Os emblemas de conclusão de coorte estarão disponíveis em [Minhas conquistas](https://experienceleague.adobe.com/pt-br/premium/my-achievements).
