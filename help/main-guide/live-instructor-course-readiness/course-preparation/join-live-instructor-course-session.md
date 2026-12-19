@@ -33,4 +33,4 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
    >
    >A sala de reunião fica disponível 15 minutos antes da hora de início.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).

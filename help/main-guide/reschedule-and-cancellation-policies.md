@@ -33,4 +33,4 @@ Para reprogramar para uma data diferente:
 
 Visite os [Termos e Condições](/help/main-guide/terms-and-conditions.md) para obter informações completas sobre reagendamento, cancelamento e políticas de não comparência.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).
