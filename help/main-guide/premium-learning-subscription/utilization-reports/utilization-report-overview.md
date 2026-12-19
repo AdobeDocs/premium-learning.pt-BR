@@ -38,4 +38,4 @@ O novo relatório de utilização é gerado a partir de nossa plataforma de apre
 
 O relatório atualizado também inclui insights adicionais que não estavam disponíveis anteriormente, como informações mais detalhadas sobre a conclusão e a visibilidade das não mostradas do aluno, fornecendo uma visualização mais abrangente da atividade de aprendizado da sua organização.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).

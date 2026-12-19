@@ -65,14 +65,14 @@ Se você não tiver um convite do calendário ou não puder ingressar no link pe
 
 ## Estou com problemas para reproduzir um vídeo sob demanda (ele não carrega, o player está paralisado, um módulo está ausente, etc.). O que eu faço?
 
-Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
+Se você tentou limpar o cache do navegador sem sucesso, [contate-nos](https://experienceleague.adobe.com/support/v2/pt-br/open-case) com uma captura de tela, um título de curso sob demanda e uma descrição do problema.
 
 ## Estou tendo problemas com meu ambiente de sandbox.
 
-Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+Se o ambiente de sandbox concluiu o provisionamento, mas você está com problemas de acesso, [contate nossa equipe de Suporte a Ambientes](https://experienceleague.adobe.com/support/v2/pt-br/open-case).
 
 ## Dicas de entregabilidade por email
 
 Emails de aprendizado e convites do calendário são enviados de [plsnore@adobe.com](mailto:plsnore@adobe.com) (endereço sem resposta). Para garantir que você receba atualizações importantes, adicione este endereço de email aos seus contatos ou à lista de remetentes confiáveis. Se você acha que perdeu um email, verifique sua pasta de spam ou lixo eletrônico, bem como todas as guias da caixa de entrada filtradas (como a guia **[!UICONTROL Outros]** no Outlook).
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).

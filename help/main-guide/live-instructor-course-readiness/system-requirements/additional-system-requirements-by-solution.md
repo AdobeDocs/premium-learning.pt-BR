@@ -57,4 +57,4 @@ Recomendamos baixar e instalar estas extensões do Chrome:
 * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/pt-br/docs/experience-platform/debugger/home)
 * [Adobe Target Visual Experience Composer](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).

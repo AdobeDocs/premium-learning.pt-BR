@@ -52,4 +52,4 @@ Você encontrará o link personalizado da sala de reunião virtual no convite do
 >
 >Não efetuar login. Basta testar se você pode acessar o link em seu navegador sem que a rede da sua empresa o bloqueie. Você poderá ver a mensagem &quot;o Adobe ID não está vinculado às contas da solução Adobe Experience Cloud&quot;, que é esperada. O link não tem como objetivo que os alunos acessem nada antes da aula. No primeiro dia de aula, o instrutor fornecerá as credenciais para fazer logon.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).

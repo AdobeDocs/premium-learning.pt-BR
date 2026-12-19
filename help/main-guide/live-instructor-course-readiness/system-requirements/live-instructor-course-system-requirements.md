@@ -48,4 +48,4 @@ Recursos adicionais:
 >
 >Não efetuar login. Basta testar se você pode acessar o link em seu navegador sem que a rede da sua empresa o bloqueie. Você poderá ver a mensagem &quot;o Adobe ID não está vinculado às contas da solução Adobe Experience Cloud&quot;, que é esperada. Os links não têm como objetivo que os alunos acessem nada antecipadamente até que você chegue à aula. No primeiro dia de aula, o instrutor fornecerá as credenciais para fazer logon.
 
-**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/en/open-case?lang=pt-BR).
+**Pergunta não listada aqui?** [Fale conosco](https://experienceleague.adobe.com/support/v2/pt-br/open-case).
